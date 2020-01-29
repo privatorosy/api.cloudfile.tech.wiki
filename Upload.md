@@ -16,7 +16,7 @@ curl_setopt(
     CURLOPT_POSTFIELDS,
     [
         'file' => curl_file_create(realpath('image1.jpg')),
-        'file2' => curl_file_create(realpath('image1.jpg'))
+        'file2' => curl_file_create(realpath('image2.jpg'))
     ]
 );
 
