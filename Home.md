@@ -1,6 +1,6 @@
 # CloudFile
 Server file system with simple API.
-CloudFile est une solution simple de stockage de fichier et consumable via une API. Utile pour tout vos projets, CloudFile permet l'enregistrement de fichiers (images, vidéos, textes, applications...) dans un cloud publique ou privée. 
+CloudFile is a simple file storage solution that can be consumed via an API. Useful for all your projects, CloudFile allows the storage of files (images, videos, texts, applications...) in a public or private cloud. 
 ## Summary
 * [Home](https://github.com/Mediashare/CloudFile-API/wiki/)
 * [Getting start](https://github.com/Mediashare/CloudFile-API/wiki/Getting-start)
