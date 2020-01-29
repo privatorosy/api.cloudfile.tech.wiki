@@ -7,14 +7,14 @@ composer install
 bin/console doctrine:schema:update --force
 php -S localhost:8000 -t public/
 ```
-## Usages
-### Api endpoint
+## Api endpoint
 * ``/`` List file(s)
 * ``/upload`` Upload file(s)
 * ``/info/{id}`` File informations
 * ``/show/{id}`` Show file
 * ``/download/{id}`` Download file
 * ``/remove/{id}`` Remove file
+## Usages
 ### Upload file(s)
 #### Use curl command line tool
 ```bash
