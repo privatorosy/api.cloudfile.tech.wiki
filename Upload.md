@@ -1,12 +1,11 @@
-# Upload File(s)
-## Use curl command line tool
+# Use curl command line tool
 ```bash
 curl \
   -F "file=@/home/user1/Desktop/image1.jpg" \
   -F "file2=@/home/user1/Desktop/image2.jpg" \
   localhost:8000/upload
 ```
-## Use php script with curl
+# Use php script with curl
 ```php
 // send a file
 $request = curl_init();
@@ -28,7 +27,7 @@ echo curl_exec($request);
 // close the session
 curl_close($request);
 ```
-## Add metadata to file(s)
+# Add metadata to file(s)
 You can add metadata to file(s) with GET & POST methods.
 ```bash
 curl \
