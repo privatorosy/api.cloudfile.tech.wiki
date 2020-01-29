@@ -1,9 +1,9 @@
 # Get file informations
-## Public file
+* Public file
 ```bash
 curl localhost:8000/info/{id}
 ```
-## Private file
+* Private file
 ```bash
 curl -H "ApiKey: xxxxx" localhost:8000/info/{id}
 ```
