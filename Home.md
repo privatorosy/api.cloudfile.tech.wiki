@@ -6,6 +6,6 @@ Server file system with simple API.
   * [API endpoint](https://github.com/Mediashare/CloudFile-API/wiki/Getting-Start#api-endpoint)
 * [Usages](https://github.com/Mediashare/CloudFile-API/wiki/Usages)
   * [Upload file(s)](https://github.com/Mediashare/CloudFile-API/wiki/Usages#upload-files)
-  * [Files list]()
+  * [List files]()
   * [Get file]()
 * Private Cloud
