@@ -4,4 +4,6 @@
   * [API endpoint](https://github.com/Mediashare/CloudFile-API/wiki/Getting-Start#api-endpoint)
   * [Usages](https://github.com/Mediashare/CloudFile-API/wiki/Getting-Start#usages)
     * [Upload file(s)](https://github.com/Mediashare/CloudFile-API/wiki/Getting-Start#upload-files)
+    * [Files list]()
+    * [Get file]()
 * Private Cloud
