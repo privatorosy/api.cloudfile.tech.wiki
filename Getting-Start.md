@@ -1,5 +1,4 @@
-# Getting Start
-## Installation
+# Installation
 ```bash
 git clone https://github.com/Mediashare/CloudFile-API
 cd CloudFile
@@ -7,23 +6,23 @@ composer install
 bin/console doctrine:schema:update --force
 php -S localhost:8000 -t public/
 ```
-## Api endpoint
+# Api endpoint
 * ``/`` List file(s)
 * ``/upload`` Upload file(s)
 * ``/info/{id}`` File informations
 * ``/show/{id}`` Show file
 * ``/download/{id}`` Download file
 * ``/remove/{id}`` Remove file
-## Usages
-### Upload file(s)
-#### Use curl command line tool
+# Usages
+## Upload file(s)
+### Use curl command line tool
 ```bash
 curl \
   -F "file=@/home/user1/Desktop/image1.jpg" \
   -F "file2=@/home/user1/Desktop/image2.jpg" \
   localhost:8000/upload
 ```
-#### Use php script with curl
+### Use php script with curl
 ```php
 // send a file
 $request = curl_init();
@@ -45,7 +44,7 @@ echo curl_exec($request);
 // close the session
 curl_close($request);
 ```
-#### Add metadata to file(s)
+### Add metadata to file(s)
 You can add metadata to file(s) with GET & POST methods.
 ```bash
 curl \
