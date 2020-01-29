@@ -14,7 +14,6 @@ php -S localhost:8000 -t public/
 * ``/download/{id}`` Download file
 * ``/remove/{id}`` Remove file
 # Usages
-## Upload file(s)
 ### Use curl command line tool
 ```bash
 curl \
