@@ -1,5 +1,4 @@
-# CloudFile-API
-Server file system with simple API.
+# Sommaire
 * [Home](https://github.com/Mediashare/CloudFile-API/wiki/)
 * [Getting start](https://github.com/Mediashare/CloudFile-API/wiki/Getting-start)
   * [Installation](https://github.com/Mediashare/CloudFile-API/wiki/Getting-start#installation)
